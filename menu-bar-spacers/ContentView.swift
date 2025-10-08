@@ -19,6 +19,17 @@ struct ContentView: View {
             Text("Active Spacers: \(spacerManager.spacerCount)")
                 .font(.headline)
 
+            VStack(spacing: 8) {
+                HStack {
+                    Text("Spacer Width:")
+                    Spacer()
+                    Text("\(Int(spacerManager.spacerWidth)) pt")
+                        .foregroundColor(.secondary)
+                }
+                Slider(value: $spacerManager.spacerWidth, in: 10...100, step: 5)
+            }
+            .padding(.horizontal)
+
             VStack(spacing: 12) {
                 Button("Add Spacer") {
                     spacerManager.addSpacer()

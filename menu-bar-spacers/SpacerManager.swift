@@ -10,11 +10,18 @@ import SwiftUI
 
 class SpacerManager: ObservableObject {
     @Published private(set) var spacerCount: Int = 0
+    @Published var spacerWidth: CGFloat = 30 {
+        didSet {
+            saveWidth()
+            recreateSpacers()
+        }
+    }
     private var spacers: [NSStatusItem] = []
-    private let spacerWidth: CGFloat = 30
-    private let userDefaultsKey = "spacerCount"
+    private let spacerCountKey = "spacerCount"
+    private let spacerWidthKey = "spacerWidth"
 
     init() {
+        restoreWidth()
         restoreSpacer()
     }
 
@@ -44,13 +51,41 @@ class SpacerManager: ObservableObject {
     }
 
     private func saveCount() {
-        UserDefaults.standard.set(spacerCount, forKey: userDefaultsKey)
+        UserDefaults.standard.set(spacerCount, forKey: spacerCountKey)
+    }
+
+    private func saveWidth() {
+        UserDefaults.standard.set(spacerWidth, forKey: spacerWidthKey)
+    }
+
+    private func restoreWidth() {
+        let savedWidth = UserDefaults.standard.double(forKey: spacerWidthKey)
+        if savedWidth > 0 {
+            spacerWidth = savedWidth
+        }
     }
 
     private func restoreSpacer() {
-        let count = UserDefaults.standard.integer(forKey: userDefaultsKey)
+        let count = UserDefaults.standard.integer(forKey: spacerCountKey)
         for _ in 0..<count {
             addSpacer()
         }
+    }
+
+    private func recreateSpacers() {
+        let count = spacerCount
+        // Remove all existing spacers
+        for item in spacers {
+            NSStatusBar.system.removeStatusItem(item)
+        }
+        spacers.removeAll()
+
+        // Recreate with new width
+        for _ in 0..<count {
+            let statusItem = NSStatusBar.system.statusItem(withLength: spacerWidth)
+            statusItem.button?.title = ""
+            spacers.append(statusItem)
+        }
+        spacerCount = spacers.count
     }
 }
