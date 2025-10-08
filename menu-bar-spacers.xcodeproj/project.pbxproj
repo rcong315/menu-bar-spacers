@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		8FE5AB5D2E961C75000D5693 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8FE5AB462E961C74000D5693 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE5AB4D2E961C74000D5693;
+			remoteInfo = "menu-bar-spacers";
+		};
+		8FE5AB672E961C75000D5693 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8FE5AB462E961C74000D5693 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8FE5AB4D2E961C74000D5693;
+			remoteInfo = "menu-bar-spacers";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		8FE5AB4E2E961C74000D5693 /* menu-bar-spacers.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "menu-bar-spacers.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE5AB5C2E961C75000D5693 /* menu-bar-spacersTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "menu-bar-spacersTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8FE5AB662E961C75000D5693 /* menu-bar-spacersUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "menu-bar-spacersUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8FE5AB502E961C74000D5693 /* menu-bar-spacers */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "menu-bar-spacers";
+			sourceTree = "<group>";
+		};
+		8FE5AB5F2E961C75000D5693 /* menu-bar-spacersTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "menu-bar-spacersTests";
+			sourceTree = "<group>";
+		};
+		8FE5AB692E961C75000D5693 /* menu-bar-spacersUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "menu-bar-spacersUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8FE5AB4B2E961C74000D5693 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE5AB592E961C75000D5693 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE5AB632E961C75000D5693 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8FE5AB452E961C74000D5693 = {
+			isa = PBXGroup;
+			children = (
+				8FE5AB502E961C74000D5693 /* menu-bar-spacers */,
+				8FE5AB5F2E961C75000D5693 /* menu-bar-spacersTests */,
+				8FE5AB692E961C75000D5693 /* menu-bar-spacersUITests */,
+				8FE5AB4F2E961C74000D5693 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8FE5AB4F2E961C74000D5693 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8FE5AB4E2E961C74000D5693 /* menu-bar-spacers.app */,
+				8FE5AB5C2E961C75000D5693 /* menu-bar-spacersTests.xctest */,
+				8FE5AB662E961C75000D5693 /* menu-bar-spacersUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8FE5AB4D2E961C74000D5693 /* menu-bar-spacers */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE5AB702E961C75000D5693 /* Build configuration list for PBXNativeTarget "menu-bar-spacers" */;
+			buildPhases = (
+				8FE5AB4A2E961C74000D5693 /* Sources */,
+				8FE5AB4B2E961C74000D5693 /* Frameworks */,
+				8FE5AB4C2E961C74000D5693 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8FE5AB502E961C74000D5693 /* menu-bar-spacers */,
+			);
+			name = "menu-bar-spacers";
+			packageProductDependencies = (
+			);
+			productName = "menu-bar-spacers";
+			productReference = 8FE5AB4E2E961C74000D5693 /* menu-bar-spacers.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8FE5AB5B2E961C75000D5693 /* menu-bar-spacersTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE5AB732E961C75000D5693 /* Build configuration list for PBXNativeTarget "menu-bar-spacersTests" */;
+			buildPhases = (
+				8FE5AB582E961C75000D5693 /* Sources */,
+				8FE5AB592E961C75000D5693 /* Frameworks */,
+				8FE5AB5A2E961C75000D5693 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8FE5AB5E2E961C75000D5693 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8FE5AB5F2E961C75000D5693 /* menu-bar-spacersTests */,
+			);
+			name = "menu-bar-spacersTests";
+			packageProductDependencies = (
+			);
+			productName = "menu-bar-spacersTests";
+			productReference = 8FE5AB5C2E961C75000D5693 /* menu-bar-spacersTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8FE5AB652E961C75000D5693 /* menu-bar-spacersUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8FE5AB762E961C75000D5693 /* Build configuration list for PBXNativeTarget "menu-bar-spacersUITests" */;
+			buildPhases = (
+				8FE5AB622E961C75000D5693 /* Sources */,
+				8FE5AB632E961C75000D5693 /* Frameworks */,
+				8FE5AB642E961C75000D5693 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8FE5AB682E961C75000D5693 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8FE5AB692E961C75000D5693 /* menu-bar-spacersUITests */,
+			);
+			name = "menu-bar-spacersUITests";
+			packageProductDependencies = (
+			);
+			productName = "menu-bar-spacersUITests";
+			productReference = 8FE5AB662E961C75000D5693 /* menu-bar-spacersUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8FE5AB462E961C74000D5693 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					8FE5AB4D2E961C74000D5693 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					8FE5AB5B2E961C75000D5693 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 8FE5AB4D2E961C74000D5693;
+					};
+					8FE5AB652E961C75000D5693 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 8FE5AB4D2E961C74000D5693;
+					};
+				};
+			};
+			buildConfigurationList = 8FE5AB492E961C74000D5693 /* Build configuration list for PBXProject "menu-bar-spacers" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8FE5AB452E961C74000D5693;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8FE5AB4F2E961C74000D5693 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8FE5AB4D2E961C74000D5693 /* menu-bar-spacers */,
+				8FE5AB5B2E961C75000D5693 /* menu-bar-spacersTests */,
+				8FE5AB652E961C75000D5693 /* menu-bar-spacersUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8FE5AB4C2E961C74000D5693 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE5AB5A2E961C75000D5693 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE5AB642E961C75000D5693 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8FE5AB4A2E961C74000D5693 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE5AB582E961C75000D5693 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FE5AB622E961C75000D5693 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8FE5AB5E2E961C75000D5693 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE5AB4D2E961C74000D5693 /* menu-bar-spacers */;
+			targetProxy = 8FE5AB5D2E961C75000D5693 /* PBXContainerItemProxy */;
+		};
+		8FE5AB682E961C75000D5693 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8FE5AB4D2E961C74000D5693 /* menu-bar-spacers */;
+			targetProxy = 8FE5AB672E961C75000D5693 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8FE5AB6E2E961C75000D5693 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8FE5AB6F2E961C75000D5693 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		8FE5AB712E961C75000D5693 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "menu-bar-spacers/menu_bar_spacers.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.rcong.menu-bar-spacers";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8FE5AB722E961C75000D5693 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "menu-bar-spacers/menu_bar_spacers.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.rcong.menu-bar-spacers";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		8FE5AB742E961C75000D5693 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.rcong.menu-bar-spacersTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/menu-bar-spacers.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/menu-bar-spacers";
+			};
+			name = Debug;
+		};
+		8FE5AB752E961C75000D5693 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.rcong.menu-bar-spacersTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/menu-bar-spacers.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/menu-bar-spacers";
+			};
+			name = Release;
+		};
+		8FE5AB772E961C75000D5693 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.rcong.menu-bar-spacersUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "menu-bar-spacers";
+			};
+			name = Debug;
+		};
+		8FE5AB782E961C75000D5693 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.rcong.menu-bar-spacersUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "menu-bar-spacers";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8FE5AB492E961C74000D5693 /* Build configuration list for PBXProject "menu-bar-spacers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE5AB6E2E961C75000D5693 /* Debug */,
+				8FE5AB6F2E961C75000D5693 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE5AB702E961C75000D5693 /* Build configuration list for PBXNativeTarget "menu-bar-spacers" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE5AB712E961C75000D5693 /* Debug */,
+				8FE5AB722E961C75000D5693 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE5AB732E961C75000D5693 /* Build configuration list for PBXNativeTarget "menu-bar-spacersTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE5AB742E961C75000D5693 /* Debug */,
+				8FE5AB752E961C75000D5693 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8FE5AB762E961C75000D5693 /* Build configuration list for PBXNativeTarget "menu-bar-spacersUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8FE5AB772E961C75000D5693 /* Debug */,
+				8FE5AB782E961C75000D5693 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8FE5AB462E961C74000D5693 /* Project object */;
+}
